@@ -2,7 +2,7 @@ import { initializeApp } from 'firebase/app'
 import { getAuth } from 'firebase/auth'
 import { getFirestore } from 'firebase/firestore'
 
-const firebaseConfig = {
+export const firebaseConfig = {
   apiKey: "AIzaSyBIrTGDk84DC9FLXXBsm3qD88pey7cGNNw",
   authDomain: "studentmart-web.firebaseapp.com",
   projectId: "studentmart-web",
